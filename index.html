@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="ガチ検証｜シズマの運営者本人が使用する、YouTubeチャンネル分析ツールの説明とデータの取り扱い。">
+  <title>ガチ検証 チャンネル分析</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <a class="brand" href="./">ガチ検証<span>チャンネル分析</span></a>
+    <nav aria-label="サイト案内"><a aria-current="page" href="./">アプリについて</a><a href="privacy.html">プライバシー</a></nav>
+  </header>
+  <main id="main">
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">GACHI KENSHO · CHANNEL ANALYTICS</p>
+      <h1 id="title">チャンネルの数字を、<br>毎日そのまま残す。</h1>
+      <p class="lead">「ガチ検証 チャンネル分析」は、YouTubeチャンネル「ガチ検証｜シズマ」の運営者本人が、自分のチャンネルの数字を記録して振り返るために使うPC用の内部ツールです。</p>
+      <p>このサイトはアプリの説明ページです。ブラウザ上でGoogleへログインしたり、データを表示・送信したりする機能はありません。第三者向けのサービスやアカウント登録は提供していません。</p>
+    </section>
+    <section class="content-section" aria-labelledby="purpose">
+      <p class="section-number" aria-hidden="true">01</p>
+      <div><h2 id="purpose">何をするツールか</h2>
+        <p>YouTube API Services（YouTube Data API、YouTube Analytics API、YouTube Reporting API）を使用し、本人のチャンネルの数字を決まった時刻に取得して、本人のPCに記録します。</p>
+        <ol class="steps"><li>本人がPC上のアプリからGoogleの許可画面を開き、自分のチャンネルの読み取りを許可する</li><li>アプリが毎日決まった時刻に、視聴回数・総再生時間・登録者数・収益・インプレッションなどの数字を取得する</li><li>本人がPC上で、投稿後の伸び方や、過去・普段との違いを確認する</li></ol>
+        <p class="note">読み取り専用のツールです。動画・コメント・チャンネルの設定を変更する機能はありません。</p>
+      </div>
+    </section>
+    <section class="content-section" aria-labelledby="permission">
+      <p class="section-number" aria-hidden="true">02</p>
+      <div><h2 id="permission">Googleとの接続と本人の許可</h2>
+        <p>PC上のアプリがGoogleの認可画面を開き、本人が対象のアカウントとチャンネルを選んで許可します。Googleのパスワードをこのサイトやアプリへ入力する必要はありません。</p>
+        <p>要求する権限は次の3つで、すべて読み取り専用です。</p>
+        <ul><li><code>youtube.readonly</code>：チャンネルと動画の一覧・統計の読み取り</li><li><code>yt-analytics.readonly</code>：YouTubeアナリティクスの数字の読み取り</li><li><code>yt-analytics-monetary.readonly</code>：収益に関する数字の読み取り</li></ul>
+        <p>認証情報と取得した数字は本人のPC上に保存し、このサイトや公開リポジトリには保存しません。詳しくは<a href="privacy.html">プライバシーポリシー</a>を確認してください。</p>
+      </div>
+    </section>
+    <section class="content-section" id="terms" aria-labelledby="terms-title">
+      <p class="section-number" aria-hidden="true">03</p>
+      <div><h2 id="terms-title">利用条件・問い合わせ</h2>
+        <p>本ツールは独立した内部ツールで、GoogleまたはYouTubeが提供・推奨する製品ではありません。利用者は本ページ、プライバシーポリシー、および<a href="https://www.youtube.com/t/terms">YouTube利用規約</a>に同意して利用します。</p>
+        <p>運営・開発：ガチ検証｜シズマのチャンネル運営者。アプリやデータの扱いに関する質問は、<a href="https://github.com/wolfintimo/gachi-kensho-analytics/issues">この説明サイトの問い合わせ窓口</a>へ連絡できます。投稿は公開されるため、パスワード・認証情報・個人情報は書かないでください。</p>
+      </div>
+    </section>
+  </main>
+  <footer><span>ガチ検証 チャンネル分析</span><span>更新日：2026年12月8日</span><a href="privacy.html">プライバシーポリシー</a></footer>
+</body>
+</html>
